@@ -75,6 +75,20 @@ const App: React.FC = () => {
       icon: '📊',
       url: 'https://merry-bunny-e481b5.netlify.app/',
       description: 'Analytics & reporting'
+    },
+         { 
+      name: 'Qualification Gate', 
+      key: 'qualification-gate',
+      icon: '📝',
+      url: 'https://qualification-gate.vercel.app/',
+      description: 'Qualification-Gate-Quiz'
+    },
+    { 
+      name: 'Daily Spotlight', 
+      key: 'daily-spotlight',
+      icon: '🌟',
+      url: 'https://daily-spotlight-dashboard.vercel.app/',
+      description: 'Daily-Spotlight-Dashboard'
     }
   ];
 
